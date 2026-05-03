@@ -1,4 +1,4 @@
-if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
+-- if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
 
 -- AstroUI provides the basis for configuring the AstroNvim User Interface
 -- Configuration documentation can be found with `:h astroui`
@@ -18,7 +18,30 @@ return {
         -- Normal = { bg = "#000000" },
       },
       astrodark = { -- a table of overrides/changes when applying the astrotheme theme
-        -- Normal = { bg = "#000000" },
+        -- Edit Window
+        Normal = { bg = "NONE" },
+        NormalNC = { bg = "NONE" },
+        -- neo-tree (文件侧边栏)
+        NeoTreeNormal = { bg = "NONE" },
+        NeoTreeNormalNC = { bg = "NONE" },
+        NeoTreeTabActive = { bg = "NONE", fg = "#7aa2f7" },
+        NeoTreeTabInactive = { bg = "NONE", fg = "#5c6370" },
+        NeoTreeTabSeparatorActive = { bg = "NONE" },
+        NeoTreeTabSeparatorInactive = { bg = "NONE" },
+        -- neo-tree 窗口分割线
+        NeoTreeWinSeparator = { fg = "#2a2e36", bg = "NONE" },
+        -- TableLine (nvim 原生 Tab)
+        TabLineFill = { bg = "NONE" },
+        -- WinBar 透明
+        WinBarNC = { bg = "NONE" },
+        WinBar = { bg = "NONE" },
+        StatusLine = { bg = "NONE" },
+        StatusLineNC = { bg = "NONE" },
+        -- Edit 创建分割线
+        WinSeparator = {
+          fg = "#2a2e36",
+          bg = "NONE"
+        }
       },
     },
     -- Icons can be configured throughout the interface
